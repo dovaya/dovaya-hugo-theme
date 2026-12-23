@@ -6,9 +6,6 @@
             {{- .Content | safeHTML -}}
         {{- else -}}
         <picture>
-            {{- with resources.Get "logo.avif" -}}
-                <source srcset="{{- .Permalink -}}" type="image/avif">
-            {{- end -}}
             {{- with resources.Get "logo.webp" -}}
                 <source srcset="{{- .Permalink -}}" type="image/webp">
             {{- end -}}
